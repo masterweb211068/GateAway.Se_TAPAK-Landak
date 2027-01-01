@@ -1,0 +1,1 @@
+# GateAway.Se_TAPAK-Landak
